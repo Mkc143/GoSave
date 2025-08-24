@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+
+    <title>Text Saver</title>
+</head>
+
+<body bgcolor="black">
+    <center>
+        <h1 style="color: white;font-family: 'Open Sans', sans-serif;">Go Text Saver</h1>
+    </center>
+
+    <form action="/post" method="post">
+        <textarea name="data" style="height: 500px; width: 100%; background-color: #444;font-size: large;color: white;">{{ .text}}</textarea>
+        <center><div style="margin-top: 5px;"><input style="height: 50px;width: 100%;font-weight: bold;font-size: large; background-color: grey;" type="submit" value="Paste"></div></center>
+    </form>
+</body>
+
+</html>
